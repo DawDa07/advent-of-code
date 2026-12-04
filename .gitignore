@@ -1,6 +1,7 @@
 solution
 solution_part2
 *.o
+*.dSYM/
 .vscode/
 .DS_Store
 input.txt
