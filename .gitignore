@@ -1,0 +1,4 @@
+input.txt
+*.o
+.vscode/
+.DS_Store
