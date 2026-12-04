@@ -1,4 +1,6 @@
-input.txt
+solution
+solution_part2
 *.o
 .vscode/
 .DS_Store
+input.txt
