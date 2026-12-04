@@ -4,3 +4,4 @@ solution_part2
 *.dSYM/
 .vscode/
 .DS_Store
+input.txt
