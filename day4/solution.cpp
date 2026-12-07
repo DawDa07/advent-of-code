@@ -29,7 +29,8 @@ int main(){
                 int cur = j % i;
                 if(barcodes[c][j] == '?'){
                     okay = 1;
-                }else if (temp[cur] == '0'){
+                }
+                else if (temp[cur] == '0'){
                     temp[cur] = barcodes[c][j];
                 }else{
                     if (temp[cur] != barcodes[c][j]){
